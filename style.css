@@ -1,0 +1,65 @@
+/* ------------- الأساسيات (العرض الموبايل) ------------- */
+
+/* يجعل الحساب أسهل ويمنع المشاكل */
+* {
+  box-sizing: border-box;
+}
+
+/* تصميم عرض الموبايل (بدون استعلامات) */
+.container {
+  width: 100%;
+}
+
+.container div {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+
+/* ------------- استعلام الوسائط الأول (Tablet - عند 772px) ------------- */
+@media (min-width: 772px) {
+
+  .container {
+    display: flex;
+    flex-wrap: wrap;           /* حتى تصير صفّين */
+    justify-content: space-between;
+  }
+
+  .container div {
+    width: 45%;                /* المطلوب: كل div ياخذ 45% */
+    margin-bottom: 20px;
+  }
+
+  /* الصور لا تتجاوز 30% من ارتفاع النافذة */
+  .container img {
+    max-height: 30vh;          /* 30% من ارتفاع الشاشة */
+    width: 100%;
+    object-fit: cover; 
+  }
+}
+
+
+
+/* ------------- استعلام الوسائط الثاني (Large Screen - عند 998px) ------------- */
+@media (min-width: 998px) {
+
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .container div {
+    width: 30%;               /* المطلوب: 3 أعمدة */
+    margin-bottom: 20px;
+  }
+
+  /* لا تغييرات إضافية مطلوبة حسب الواجب */
+}
